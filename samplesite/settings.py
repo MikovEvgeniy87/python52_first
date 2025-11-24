@@ -20,7 +20,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # See https://docs.djangoproject.com/en/5.2/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-#0f4)&&ml&ynhkkn@a&m(61xi5=w$5ouvfs*-baf(5gv)=n7k1'
+SECRET_KEY = 'django-insecure-^c+zn^xj$i86t@%()_922y%&dcij7o1!k82k2e#y*w335@4(_n'
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
@@ -38,7 +38,7 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
 
-    'bboard', #'bboard.apps.BboardConfig',
+    'bboard',  # 'bboard.apps.BboardConfig',
 ]
 
 MIDDLEWARE = [
@@ -104,7 +104,7 @@ AUTH_PASSWORD_VALIDATORS = [
 # Internationalization
 # https://docs.djangoproject.com/en/5.2/topics/i18n/
 
-LANGUAGE_CODE = 'ru-ru' # 'kk'
+LANGUAGE_CODE = 'ru-ru'  # 'kk'
 
 TIME_ZONE = 'Asia/Almaty'
 
